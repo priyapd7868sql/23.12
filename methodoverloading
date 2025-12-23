@@ -1,0 +1,22 @@
+package project ;
+public class Methodoverloading {
+	
+	int add(int x,int y) {
+	return x+y;
+	}
+	int add(int x,int y,int z) {
+	return x+y+z;
+	}
+	double add(double x,double y) {
+    return x+y;
+	}
+	public static void main(String[]args) {
+		Methodoverloading num=new Methodoverloading();
+		System.out.println("addition of 2 integers is: " +num.add(25, 25));
+		System.out.println("addition of 3 integers is: " +num.add(5, 5, 5));
+		System.out.println("addition of 2 doubles is: " +num.add(4.5, 5.5));
+	}
+}
+addition of 2 integers is: 50
+addition of 3 integers is: 15
+addition of 2 doubles is: 10.0
